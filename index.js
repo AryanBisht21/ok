@@ -2,5 +2,13 @@ const age=21;
 const name="Aryan Bisht";
 function getName(name)
 {
-    return name;
+    return name2;
+}
+function getRoll()
+{
+    return 'roll number';
+}
+function getHell()
+{
+    return 'hell';
 }
