@@ -20,3 +20,7 @@ function ok()
 {
     return "hello";
 }
+function feature()
+{
+    return 'screen';
+}
