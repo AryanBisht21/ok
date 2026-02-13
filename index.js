@@ -12,3 +12,11 @@ function getHell()
 {
     return 'hell';
 }
+function sale()
+{
+    return 'sale';
+}
+function ok()
+{
+    return "hello";
+}
